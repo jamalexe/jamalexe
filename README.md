@@ -1,1 +1,24 @@
-👨‍💻 Jamal | IT Specialist & Aspiring AutomatorIT Specialist for System Integration based in Germany, bridging the gap between Infrastructure and Code.Current Focus: IT Support (L1–L3), Networking & Infrastructure.The Mission: Automating the boring stuff and evolving into a DevOps/Automation-centric role.Learning Path: Masterining Python and Modern Software Workflows.🛠️ Tech Stack & SkillsCategoryTools & TechInfrastructureCisco Networking, System Administration, TroubleshootingDevelopmentPython (Learning), Git, Shell ScriptingInterestsIT Automation, Cyber Security, Cloud Infrastructure
+# 👋 Hi, I'm Jamal
+
+💻 IT Specialist – System Integration based in Germany.
+
+Currently working in **IT Support (1st–3rd Level)** with experience in **networking, infrastructure and troubleshooting**.
+
+## 🚀 What this GitHub is about
+
+This account documents my journey into **software development and automation**.
+I'm building projects to improve my skills in **Python, programming and modern development tools**.
+
+## ⚙️ Tech & Interests
+
+Python • Automation • Networking (Cisco) • Infrastructure • Cyber Security
+
+## 📚 Currently Learning
+
+* Programming fundamentals
+* Building small software tools
+* Automation for IT processes
+
+## 🎯 Goal
+
+To grow into a role where I can combine **IT infrastructure knowledge with software development and automation**.
